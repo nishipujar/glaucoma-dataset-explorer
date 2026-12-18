@@ -1,0 +1,10 @@
+removed_criterion,winner,winner_score
+modality_completeness,GRAPE,88.2
+patient_eye_linkage,GRAPE,88.2
+visits_spacing,GRAPE,88.2
+temporal_alignment,GRAPE,94.4
+labels,GRAPE,88.9
+size_diversity,GRAPE,94.4
+missing_data_transparency,GRAPE,88.9
+access_licence,GRAPE,89.1
+documentation,GRAPE,89.2

@@ -1,0 +1,63 @@
+{
+  "scoring_scale": {
+    "0": "Not reported in the reviewed source; this does not prove the data are absent.",
+    "1": "Partially documented or limited.",
+    "2": "Documented in the reviewed source.",
+    "3": "Complete and verified; not assigned in this documentation-based review."
+  },
+  "criteria": [
+    {
+      "name": "Modality completeness",
+      "weight": 0.15,
+      "definition": "Availability of relevant structural, functional and clinical modalities."
+    },
+    {
+      "name": "Patient / eye linkage",
+      "weight": 0.15,
+      "definition": "Documented ability to link patient and eye records."
+    },
+    {
+      "name": "Visits and spacing",
+      "weight": 0.15,
+      "definition": "Repeated visits and documented visit structure."
+    },
+    {
+      "name": "Temporal alignment",
+      "weight": 0.1,
+      "definition": "Availability of time-matched modalities across visits."
+    },
+    {
+      "name": "Labels",
+      "weight": 0.1,
+      "definition": "Diagnosis or progression labels documented."
+    },
+    {
+      "name": "Size and diversity",
+      "weight": 0.1,
+      "definition": "Cohort size and population diversity."
+    },
+    {
+      "name": "Missing-data transparency",
+      "weight": 0.1,
+      "definition": "Transparency about missing modalities and incomplete records."
+    },
+    {
+      "name": "Access and licence",
+      "weight": 0.08,
+      "definition": "Access route and reuse licence documented."
+    },
+    {
+      "name": "Documentation",
+      "weight": 0.07,
+      "definition": "Availability of original dataset documentation."
+    }
+  ],
+  "gate_rules": {
+    "access_licence": "Score >= 2",
+    "documentation": "Score >= 2",
+    "patient_eye_linkage": "Score >= 2",
+    "visits_spacing": "Score >= 2"
+  },
+  "evidence_note": "Scores are desk-review judgements transcribed from the case-study presentation and should be checked against the cited original papers before publication.",
+  "references_note": "Use the complete reference list in the case-study presentations; verify dataset licences and current access terms before reusing original data."
+}

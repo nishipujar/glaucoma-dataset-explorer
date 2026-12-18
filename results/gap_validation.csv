@@ -1,0 +1,7 @@
+dataset,structural,functional,clinical,temporal,behavioural,coverage_out_of_5
+GRAPE,1,1.0,1.0,1.0,0,4.0
+Harvard-GDP,1,1.0,0.5,0.5,0,3.0
+PAPILA,1,0.5,1.0,0.0,0,2.5
+GAMMA,1,0.5,0.0,0.0,0,1.5
+Gaze datasets,0,0.5,1.0,0.0,1,2.5
+REFUGE/REFUGE2,1,0.0,0.0,0.0,0,1.0

@@ -1,0 +1,280 @@
+{
+  "project": "Exploration and Analysis of Scientific Datasets for Glaucoma Research",
+  "simulation_count": 10000,
+  "random_seed": 42,
+  "scoring_scale": "0=not reported, 1=partial, 2=documented",
+  "suitability_ranking": [
+    {
+      "dataset": "GRAPE",
+      "suitability_index": 90.0,
+      "rank": 1
+    },
+    {
+      "dataset": "Harvard-GDP",
+      "suitability_index": 75.0,
+      "rank": 2
+    },
+    {
+      "dataset": "PAPILA",
+      "suitability_index": 70.0,
+      "rank": 3
+    },
+    {
+      "dataset": "GAMMA",
+      "suitability_index": 62.5,
+      "rank": 4
+    },
+    {
+      "dataset": "Gaze datasets",
+      "suitability_index": 45.0,
+      "rank": 5
+    },
+    {
+      "dataset": "REFUGE/REFUGE2",
+      "suitability_index": 42.5,
+      "rank": 6
+    }
+  ],
+  "decision_gates": [
+    {
+      "dataset": "GRAPE",
+      "access_gate": true,
+      "metadata_transparency_gate": true,
+      "patient_eye_linkage_gate": true,
+      "visits_gate": true,
+      "gates_passed": 4,
+      "all_gates_passed": true
+    },
+    {
+      "dataset": "Harvard-GDP",
+      "access_gate": true,
+      "metadata_transparency_gate": true,
+      "patient_eye_linkage_gate": false,
+      "visits_gate": false,
+      "gates_passed": 2,
+      "all_gates_passed": false
+    },
+    {
+      "dataset": "PAPILA",
+      "access_gate": true,
+      "metadata_transparency_gate": true,
+      "patient_eye_linkage_gate": true,
+      "visits_gate": false,
+      "gates_passed": 3,
+      "all_gates_passed": false
+    },
+    {
+      "dataset": "GAMMA",
+      "access_gate": true,
+      "metadata_transparency_gate": true,
+      "patient_eye_linkage_gate": false,
+      "visits_gate": false,
+      "gates_passed": 2,
+      "all_gates_passed": false
+    },
+    {
+      "dataset": "Gaze datasets",
+      "access_gate": true,
+      "metadata_transparency_gate": false,
+      "patient_eye_linkage_gate": false,
+      "visits_gate": false,
+      "gates_passed": 1,
+      "all_gates_passed": false
+    },
+    {
+      "dataset": "REFUGE/REFUGE2",
+      "access_gate": true,
+      "metadata_transparency_gate": false,
+      "patient_eye_linkage_gate": false,
+      "visits_gate": false,
+      "gates_passed": 1,
+      "all_gates_passed": false
+    }
+  ],
+  "task_scenarios": [
+    {
+      "dataset": "GRAPE",
+      "proposed_weights": 90.0,
+      "equal_weights": 88.9,
+      "cross_sectional": 93.3,
+      "progression": 88.0
+    },
+    {
+      "dataset": "Harvard-GDP",
+      "proposed_weights": 75.0,
+      "equal_weights": 77.8,
+      "cross_sectional": 90.0,
+      "progression": 66.0
+    },
+    {
+      "dataset": "PAPILA",
+      "proposed_weights": 70.0,
+      "equal_weights": 72.2,
+      "cross_sectional": 93.3,
+      "progression": 56.0
+    },
+    {
+      "dataset": "GAMMA",
+      "proposed_weights": 62.5,
+      "equal_weights": 66.7,
+      "cross_sectional": 83.3,
+      "progression": 50.0
+    },
+    {
+      "dataset": "Gaze datasets",
+      "proposed_weights": 45.0,
+      "equal_weights": 50.0,
+      "cross_sectional": 60.0,
+      "progression": 36.0
+    },
+    {
+      "dataset": "REFUGE/REFUGE2",
+      "proposed_weights": 42.5,
+      "equal_weights": 50.0,
+      "cross_sectional": 56.7,
+      "progression": 34.0
+    }
+  ],
+  "sensitivity": [
+    {
+      "dataset": "GRAPE",
+      "mean_rank": 1.0,
+      "probability_rank_1_pct": 99.9,
+      "probability_top_2_pct": 100.0
+    },
+    {
+      "dataset": "Harvard-GDP",
+      "mean_rank": 2.1,
+      "probability_rank_1_pct": 0.1,
+      "probability_top_2_pct": 88.0
+    },
+    {
+      "dataset": "PAPILA",
+      "mean_rank": 2.9,
+      "probability_rank_1_pct": 0.0,
+      "probability_top_2_pct": 12.0
+    },
+    {
+      "dataset": "GAMMA",
+      "mean_rank": 4.0,
+      "probability_rank_1_pct": 0.0,
+      "probability_top_2_pct": 0.0
+    },
+    {
+      "dataset": "Gaze datasets",
+      "mean_rank": 5.2,
+      "probability_rank_1_pct": 0.0,
+      "probability_top_2_pct": 0.0
+    },
+    {
+      "dataset": "REFUGE/REFUGE2",
+      "mean_rank": 5.8,
+      "probability_rank_1_pct": 0.0,
+      "probability_top_2_pct": 0.0
+    }
+  ],
+  "leave_one_out": [
+    {
+      "removed_criterion": "modality_completeness",
+      "winner": "GRAPE",
+      "winner_score": 88.2
+    },
+    {
+      "removed_criterion": "patient_eye_linkage",
+      "winner": "GRAPE",
+      "winner_score": 88.2
+    },
+    {
+      "removed_criterion": "visits_spacing",
+      "winner": "GRAPE",
+      "winner_score": 88.2
+    },
+    {
+      "removed_criterion": "temporal_alignment",
+      "winner": "GRAPE",
+      "winner_score": 94.4
+    },
+    {
+      "removed_criterion": "labels",
+      "winner": "GRAPE",
+      "winner_score": 88.9
+    },
+    {
+      "removed_criterion": "size_diversity",
+      "winner": "GRAPE",
+      "winner_score": 94.4
+    },
+    {
+      "removed_criterion": "missing_data_transparency",
+      "winner": "GRAPE",
+      "winner_score": 88.9
+    },
+    {
+      "removed_criterion": "access_licence",
+      "winner": "GRAPE",
+      "winner_score": 89.1
+    },
+    {
+      "removed_criterion": "documentation",
+      "winner": "GRAPE",
+      "winner_score": 89.2
+    }
+  ],
+  "coverage": [
+    {
+      "dataset": "GRAPE",
+      "structural": 1,
+      "functional": 1.0,
+      "clinical": 1.0,
+      "temporal": 1.0,
+      "behavioural": 0,
+      "coverage_out_of_5": 4.0
+    },
+    {
+      "dataset": "Harvard-GDP",
+      "structural": 1,
+      "functional": 1.0,
+      "clinical": 0.5,
+      "temporal": 0.5,
+      "behavioural": 0,
+      "coverage_out_of_5": 3.0
+    },
+    {
+      "dataset": "PAPILA",
+      "structural": 1,
+      "functional": 0.5,
+      "clinical": 1.0,
+      "temporal": 0.0,
+      "behavioural": 0,
+      "coverage_out_of_5": 2.5
+    },
+    {
+      "dataset": "GAMMA",
+      "structural": 1,
+      "functional": 0.5,
+      "clinical": 0.0,
+      "temporal": 0.0,
+      "behavioural": 0,
+      "coverage_out_of_5": 1.5
+    },
+    {
+      "dataset": "Gaze datasets",
+      "structural": 0,
+      "functional": 0.5,
+      "clinical": 1.0,
+      "temporal": 0.0,
+      "behavioural": 1,
+      "coverage_out_of_5": 2.5
+    },
+    {
+      "dataset": "REFUGE/REFUGE2",
+      "structural": 1,
+      "functional": 0.0,
+      "clinical": 0.0,
+      "temporal": 0.0,
+      "behavioural": 0,
+      "coverage_out_of_5": 1.0
+    }
+  ],
+  "interpretation": "Scores measure documentation-based dataset suitability, not diagnostic accuracy."
+}

@@ -1,0 +1,7 @@
+dataset,suitability_index,rank
+GRAPE,90.0,1
+Harvard-GDP,75.0,2
+PAPILA,70.0,3
+GAMMA,62.5,4
+Gaze datasets,45.0,5
+REFUGE/REFUGE2,42.5,6

@@ -1,0 +1,7 @@
+dataset,mean_rank,probability_rank_1_pct,probability_top_2_pct
+GRAPE,1.0,99.9,100.0
+Harvard-GDP,2.1,0.1,88.0
+PAPILA,2.9,0.0,12.0
+GAMMA,4.0,0.0,0.0
+Gaze datasets,5.2,0.0,0.0
+REFUGE/REFUGE2,5.8,0.0,0.0

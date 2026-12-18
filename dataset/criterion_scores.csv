@@ -1,0 +1,7 @@
+dataset,modality_completeness,patient_eye_linkage,visits_spacing,temporal_alignment,labels,size_diversity,missing_data_transparency,access_licence,documentation
+GRAPE,2,2,2,1,2,1,2,2,2
+Harvard-GDP,2,1,1,0,2,2,2,2,2
+PAPILA,2,2,0,0,2,1,2,2,2
+GAMMA,2,1,0,0,2,1,2,2,2
+Gaze datasets,1,1,0,0,1,1,1,2,2
+REFUGE/REFUGE2,1,0,0,0,2,1,1,2,2

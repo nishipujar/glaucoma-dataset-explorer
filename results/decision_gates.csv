@@ -1,0 +1,7 @@
+dataset,access_gate,metadata_transparency_gate,patient_eye_linkage_gate,visits_gate,gates_passed,all_gates_passed
+GRAPE,True,True,True,True,4,True
+Harvard-GDP,True,True,False,False,2,False
+PAPILA,True,True,True,False,3,False
+GAMMA,True,True,False,False,2,False
+Gaze datasets,True,False,False,False,1,False
+REFUGE/REFUGE2,True,False,False,False,1,False
